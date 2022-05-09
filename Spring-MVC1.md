@@ -1,4 +1,4 @@
-# <view>
+# view
 
 ☆☆☆bean의 속성이 폼의 name과 같아야함!☆☆☆
 
@@ -39,7 +39,7 @@
 
 ```
 
-# <controller>
+# controller
 
 
 ```
@@ -109,7 +109,7 @@ public class HomeController {
 }
 ```
 
-# <Calc>
+# Calc
 
 ```
 package com.cmw.springmvc2;
@@ -132,7 +132,7 @@ public class Calc {
 }
 ```
 
-# <Bean>
+# Bean
 
 ```
 package com.cmw.springmvc2;
@@ -171,7 +171,7 @@ public class Bean {
 }
 ```
 
-# <view>
+# view
 ```
 
 <%@ page language="java" contentType="text/html; charset=UTF-8"
